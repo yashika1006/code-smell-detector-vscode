@@ -1,43 +1,34 @@
-# code-smell-detector-vscode
-In real-world software projects, codebases often outlive the developers who originally wrote them. When developers leave a company, new developers struggle to understand existing code, leading to:
+## code-smell-detector-vscode
 
-Poor readability
+In real-world software projects, codebases often grow large and difficult to understand. As files increase and logic becomes more complex, maintaining code quality becomes harder.
 
-Unintentional bugs
+Code Smell Detector is a VS Code extension that performs basic static analysis on JavaScript and TypeScript files to detect common code smells directly inside the editor.
 
-Increased technical debt
+The goal of this project is to help developers identify problematic patterns early and understand how their code can be improved.
 
-Introduction of new code smells as the project grows
+# Features
 
-Over time, this makes the system harder to maintain and extend.Code Smell Detector is a VS Code extension designed to help developers understand, maintain, and improve legacy and growing codebases by automatically detecting common code smells and suggesting improvements — directly inside the editor.
+Detects long functions based on line count
 
-This tool ensures that even when the original author is no longer available, the code remains clean, readable, and maintainable.
+Detects excessive if–else chains
 
- 
- # Features
+Detects duplicate or repeated logic
 
-Detects long and complex functions
+Shows warnings directly inside VS Code using the Problems panel
 
-Identifies excessive if–else chains
+Displays a summary of detected code smells after analysis
 
-Finds duplicate or repeated logic
+# How It Works
 
-Flags poor naming of components, variables, and functions
+Reads all JavaScript and TypeScript files in the workspace
 
-Detects unused variables
+Parses file contents as plain text
 
-Reports ESLint errors
+Applies rule-based checks for specific code smells
 
-Shows suggestions and warnings inside VS CodeHow It Works
+Reports warnings using VS Code diagnostics
 
-Reads the project’s source code files
-
-Performs static analysis on the code
-
-Detects potential code smells based on defined rules
-
-Displays insights and refactoring suggestions to the developer
-
+This extension uses simple static analysis techniques and does not execute or modify code.
 
 # Tech Stack
 
@@ -47,16 +38,16 @@ Node.js
 
 TypeScript
 
-ESLint
-
-
 # Why This Project Matters
 
-Helps new developers quickly understand unfamiliar code
+Helps identify maintainability issues early
 
-Reduces dependency on original code authors
+Encourages cleaner coding practices
 
-Prevents code quality degradation as the project scales
+Makes large codebases easier to understand
 
-Encourages clean coding practices from early stages
+Serves as a learning project for understanding static code analysis
 
+# About
+
+Code Smell Detector is a beginner-friendly VS Code extension that analyzes JavaScript and TypeScript source files to detect basic code smells. It focuses on readability and maintainability by highlighting problematic patterns directly in the editor.
